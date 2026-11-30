@@ -16083,5 +16083,262 @@
       "verified_at": "2026-11-27T15:43:05+00:00",
       "verifier": "verify-v1"
     }
+  },
+  {
+    "quote_id": "Q-1c83ee859a94307a",
+    "quote_text": "\"One of the problems that the Russians have is that the public has completely lost trust in the official statements of government and the government's ability to adequately protect and communicate honestly,\" Greste said.\n\n\"I think it would be a huge loss for Ukraine if it went [down] the same path.\"",
+    "speaker": "Peter Greste",
+    "quote_kind": "direct_quote",
+    "topics": [
+      "domestic_politics"
+    ],
+    "materiality": 2,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+    "article_url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
+    "published_at": "2026-11-30T14:28:39+00:00",
+    "extracted_at": "2026-11-30T17:33:00+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "0bcfd8326ed98370fbe2703a0e62894f9a536a055cc04950dd5d0d223f440d00",
+    "locator": {
+      "end": "p17.s0",
+      "paragraphs": [
+        16,
+        17
+      ],
+      "start": "p16.s0"
+    },
+    "rationale": "Warns of trust erosion in Ukraine if it follows Russia's restrictive path.",
+    "verification": {
+      "body_sha256": "2afc9355301cdaedec2a7cdad55f53de804679759e54145a90c02a62be95a0d7",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "0814f48a9450d0b6b57b8e5f1fde2647ac95b7e12cbe4923a62f2942e368ea05",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-11-30T17:33:00+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-1dd7a3b77e780602",
+    "quote_text": "Russia has repeatedly targeted Ukraine's energy infrastructure - particularly over successive winters since the start of its full-scale invasion in 2022 - causing widespread cuts to heating, power and water.\n\nMoscow says it only hits sites linked to Ukraine's military, but critics accuse it of intentionally targeting civilian infrastructure with the aim of affecting Ukrainian morale.",
+    "speaker": null,
+    "quote_kind": "reporting",
+    "topics": [
+      "war_intensity",
+      "humanitarian"
+    ],
+    "materiality": 3,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+    "article_url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
+    "published_at": "2026-11-30T14:28:39+00:00",
+    "extracted_at": "2026-11-30T17:33:00+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "5b7db070d4f0c52dd8ad97006a431ebd52448f34b35a2b3fcefecd4815bd533c",
+    "locator": {
+      "end": "p6.s0",
+      "paragraphs": [
+        5,
+        6
+      ],
+      "start": "p5.s0"
+    },
+    "rationale": "Summarises the pattern of Russian winter strikes on energy and the dispute over targeting.",
+    "verification": {
+      "body_sha256": "2afc9355301cdaedec2a7cdad55f53de804679759e54145a90c02a62be95a0d7",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "0814f48a9450d0b6b57b8e5f1fde2647ac95b7e12cbe4923a62f2942e368ea05",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-11-30T17:33:00+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-bb5c4f4c3024a478",
+    "quote_text": "Ukraine's president has urged ministers to curb reporting on the effects of Russian strikes on critical infrastructure, prompting criticism from a press freedom group.\n\nVolodymyr Zelensky also called for restrictions on the restoration of Ukraine's infrastructure, which has faced continuous bombardment from Russia that is only predicted to worsen over the winter.",
+    "speaker": null,
+    "quote_kind": "reporting",
+    "topics": [
+      "domestic_politics",
+      "war_intensity"
+    ],
+    "materiality": 4,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+    "article_url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
+    "published_at": "2026-11-30T14:28:39+00:00",
+    "extracted_at": "2026-11-30T17:33:00+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "8e6fe4e2d06c36d468c6ad287b6f6d1bc7adf782e45fd0d46076a9573cfac06e",
+    "locator": {
+      "end": "p1.s0",
+      "paragraphs": [
+        0,
+        1
+      ],
+      "start": "p0.s0"
+    },
+    "rationale": "Shows Kyiv curbing reporting on strikes as infrastructure bombardment is expected to worsen over winter.",
+    "verification": {
+      "body_sha256": "2afc9355301cdaedec2a7cdad55f53de804679759e54145a90c02a62be95a0d7",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "0814f48a9450d0b6b57b8e5f1fde2647ac95b7e12cbe4923a62f2942e368ea05",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-11-30T17:33:00+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-bd3f2d494fe4a3ec",
+    "quote_text": "Meanwhile, the AJF's head called the \"loosely framed and really broad\" restrictions a \"really worrying development\".\n\nPeter Greste said that while he understood not wanting to telegraph strategic information, the content restricted by the decree would be \"unlikely\" to tell Russia anything it did not already know from satellite and drone surveillance.",
+    "speaker": "Peter Greste",
+    "quote_kind": "direct_quote",
+    "topics": [
+      "domestic_politics"
+    ],
+    "materiality": 3,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+    "article_url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
+    "published_at": "2026-11-30T14:28:39+00:00",
+    "extracted_at": "2026-11-30T17:33:00+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "190c66b1eb40e75ea0723746bba9192d89dd97213702c8d8b22f294c8a459cad",
+    "locator": {
+      "end": "p11.s0",
+      "paragraphs": [
+        10,
+        11
+      ],
+      "start": "p10.s0"
+    },
+    "rationale": "Press freedom critique of the decree's breadth and necessity.",
+    "verification": {
+      "body_sha256": "2afc9355301cdaedec2a7cdad55f53de804679759e54145a90c02a62be95a0d7",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "0814f48a9450d0b6b57b8e5f1fde2647ac95b7e12cbe4923a62f2942e368ea05",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-11-30T17:33:00+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-df44800db6fb8ca7",
+    "quote_text": "Russia's defence ministry said it had struck substations in Sumy and Rivne on Monday. Zelensky said efforts to restore power in several regions were under way.",
+    "speaker": null,
+    "quote_kind": "reporting",
+    "topics": [
+      "war_intensity"
+    ],
+    "materiality": 3,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+    "article_url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
+    "published_at": "2026-11-30T14:28:39+00:00",
+    "extracted_at": "2026-11-30T17:33:00+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "39bb9f65211e02291af2c58ab66acfce2d60a8df2ddcca639874bb44e02ac625",
+    "locator": {
+      "end": "p7.s1",
+      "paragraphs": [
+        7,
+        7
+      ],
+      "start": "p7.s0"
+    },
+    "rationale": "Concrete recent strikes on power substations and restoration efforts.",
+    "verification": {
+      "body_sha256": "2afc9355301cdaedec2a7cdad55f53de804679759e54145a90c02a62be95a0d7",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "0814f48a9450d0b6b57b8e5f1fde2647ac95b7e12cbe4923a62f2942e368ea05",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-11-30T17:33:00+00:00",
+      "verifier": "verify-v1"
+    }
   }
 ]
