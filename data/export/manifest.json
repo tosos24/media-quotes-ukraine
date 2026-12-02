@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30T17:33:00+00:00",
-  "quote_count": 316,
+  "generated_at": "2026-12-02T00:33:20+00:00",
+  "quote_count": 343,
   "files": {
     "quotes.jsonl": {
-      "sha256": "01198c1ae90b2ad2ccc2c268c9ee5b181a200c1dca3171d4302eea248eac2e75"
+      "sha256": "978fe1dc2b1cb43fcd5413c91eadd8697d36219b73a6a6e959df9adc3bb119dc"
     },
     "quotes.json": {
-      "sha256": "d80c85f77e8f3e2493bc4b24bc322d842f30b84cad4f1a27695503d1add666d1"
+      "sha256": "2cf1593b6dca3ce2e228d58cc1cb87350a40f565e2e26e80114c64d8bd871a5a"
     },
     "quotes.csv": {
-      "sha256": "f58001f162f84aed05d192e8fa0f7c82f6943ade2d3a3ba19e45b3ced91fcc22"
+      "sha256": "61a0b8d809f83f8f59bcc2a245873bf1009c52f214424565077281fca289e72f"
     }
   },
   "schema": {
