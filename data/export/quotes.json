@@ -18924,5 +18924,421 @@
       "verified_at": "2026-12-03T05:45:00+00:00",
       "verifier": "verify-v1"
     }
+  },
+  {
+    "quote_id": "Q-013dec0f1410aa62",
+    "quote_text": "\"When Putin launched a full-scale invasion in 2022 he thought he would win easily. He thought he would win in weeks, maybe months. He is not winning this war… He is killing innocent Ukrainians, he is sacrificing Russians, and he is not winning this war,\" Miliband said at a joint press conference.",
+    "speaker": "Ed Miliband",
+    "quote_kind": "direct_quote",
+    "topics": [
+      "outlook",
+      "international_support"
+    ],
+    "materiality": 3,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+    "published_at": "2026-12-03T08:42:30+00:00",
+    "extracted_at": "2026-12-04T06:27:38+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "e4b91bfe86a415c7729652342af2cfc9d552dfde3524072edbd619a27f0f23db",
+    "locator": {
+      "end": "p21.s3",
+      "paragraphs": [
+        21,
+        21
+      ],
+      "start": "p21.s0"
+    },
+    "rationale": "UK foreign secretary's assessment that Russia is not winning the war.",
+    "verification": {
+      "body_sha256": "1bcb99a8bfe122ee92c536f955565c5d13a1854ff53c67a9f8eac16d9cf46cd6",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "181a27e2eafcf6240d316ee4926faadefe6bf6a32a69f5aaeaa4917598850255",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-12-04T06:27:38+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-01f07dc9f32b9e69",
+    "quote_text": "The volume of fast-moving, jet-powered drones and missiles has overwhelmed air defences and caused chaos and bloodshed in Kyiv, with residents sheltering in metro stations and struggling to move around the city.",
+    "speaker": null,
+    "quote_kind": "reporting",
+    "topics": [
+      "war_intensity",
+      "resources"
+    ],
+    "materiality": 4,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+    "published_at": "2026-12-03T08:42:30+00:00",
+    "extracted_at": "2026-12-04T06:27:38+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "30d9b2a82e080304bef21dd87c57a2100b1bf1eddc79d3eda1d6f98a857ee8f2",
+    "locator": {
+      "end": "p3.s0",
+      "paragraphs": [
+        3,
+        3
+      ],
+      "start": "p3.s0"
+    },
+    "rationale": "Shows Russian strike volume overwhelming Ukrainian air defences.",
+    "verification": {
+      "body_sha256": "1bcb99a8bfe122ee92c536f955565c5d13a1854ff53c67a9f8eac16d9cf46cd6",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "181a27e2eafcf6240d316ee4926faadefe6bf6a32a69f5aaeaa4917598850255",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-12-04T06:27:38+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-0e0420b835157ce1",
+    "quote_text": "Moscow has in recent months intensified its attacks against Ukraine's critical infrastructure, including energy-generating facilities and bridges.\n\nKyiv and its European allies say that - in the absence of any major success on the vast front line - Putin is seeking to break Ukrainian resistance by leaving millions of civilians without electricity and water supply during cold winter months.",
+    "speaker": null,
+    "quote_kind": "reporting",
+    "topics": [
+      "war_intensity",
+      "humanitarian",
+      "outlook"
+    ],
+    "materiality": 4,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+    "published_at": "2026-12-03T08:42:30+00:00",
+    "extracted_at": "2026-12-04T06:27:38+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "6f0a6bd9952f58bd81c5892a630d5c6c75a75ae3776ead78e705be1953d76709",
+    "locator": {
+      "end": "p34.s0",
+      "paragraphs": [
+        33,
+        34
+      ],
+      "start": "p33.s0"
+    },
+    "rationale": "Explains Russia's strategy of targeting infrastructure ahead of winter amid stalled front line.",
+    "verification": {
+      "body_sha256": "1bcb99a8bfe122ee92c536f955565c5d13a1854ff53c67a9f8eac16d9cf46cd6",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "181a27e2eafcf6240d316ee4926faadefe6bf6a32a69f5aaeaa4917598850255",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-12-04T06:27:38+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-726824956b9990af",
+    "quote_text": "At least five people were killed in a strike on a Kyiv shopping centre on Thursday morning, as Russia maintained its campaign of deadly daytime attacks on Ukraine.",
+    "speaker": null,
+    "quote_kind": "reporting",
+    "topics": [
+      "war_intensity",
+      "humanitarian"
+    ],
+    "materiality": 4,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+    "published_at": "2026-12-03T08:42:30+00:00",
+    "extracted_at": "2026-12-04T06:27:38+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "3b1bbb98f0ac88d41e3ca9c45fe2f55e592e4a3e6fb7da98a1ac1f050137919c",
+    "locator": {
+      "end": "p0.s0",
+      "paragraphs": [
+        0,
+        0
+      ],
+      "start": "p0.s0"
+    },
+    "rationale": "Documents the continuing Russian campaign of deadly daytime strikes on Kyiv.",
+    "verification": {
+      "body_sha256": "1bcb99a8bfe122ee92c536f955565c5d13a1854ff53c67a9f8eac16d9cf46cd6",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "181a27e2eafcf6240d316ee4926faadefe6bf6a32a69f5aaeaa4917598850255",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-12-04T06:27:38+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-ac2426d15cc1bd9a",
+    "quote_text": "\"The best hope we have of a peaceful outcome to this conflict where Ukraine prevails - which it must - is by us keeping the pressure on Putin. And this pressure, I do think, is having an effect.\n\n\"We will keep upping this economic and other pressure, and we obviously want to see an end to this conflict – but it must be an end to this conflict on the right terms, which is not reward this war of aggression,\" Britain's top diplomat added.",
+    "speaker": "Ed Miliband",
+    "quote_kind": "direct_quote",
+    "topics": [
+      "peace_initiatives",
+      "sanctions_economy",
+      "outlook"
+    ],
+    "materiality": 4,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+    "published_at": "2026-12-03T08:42:30+00:00",
+    "extracted_at": "2026-12-04T06:27:38+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "28444761685eb6ab69babb2a15f34f117bbc86901218c1dfd473ac46f6943bfa",
+    "locator": {
+      "end": "p23.s0",
+      "paragraphs": [
+        22,
+        23
+      ],
+      "start": "p22.s0"
+    },
+    "rationale": "States the UK position on pressure and acceptable terms for ending the war.",
+    "verification": {
+      "body_sha256": "1bcb99a8bfe122ee92c536f955565c5d13a1854ff53c67a9f8eac16d9cf46cd6",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "181a27e2eafcf6240d316ee4926faadefe6bf6a32a69f5aaeaa4917598850255",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-12-04T06:27:38+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-c54017bd33511965",
+    "quote_text": "Later in the day, Pistorius said Berlin would supply Ukraine with more IRIS-T short-range air defence missiles this winter to defend against deadly Russian air strikes.\n\n\"Preparations are already under way for the delivery of the first batch,\" he said without specifying how many missiles would be delivered.",
+    "speaker": "Boris Pistorius",
+    "quote_kind": "reported_statement",
+    "topics": [
+      "international_support"
+    ],
+    "materiality": 4,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+    "published_at": "2026-12-03T08:42:30+00:00",
+    "extracted_at": "2026-12-04T06:27:38+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "5e0770f26fe73e6eb97833be2d2eb95de0d4edddda7ec3db1ed6a854dc88aff4",
+    "locator": {
+      "end": "p15.s0",
+      "paragraphs": [
+        14,
+        15
+      ],
+      "start": "p14.s0"
+    },
+    "rationale": "Concrete German commitment of more air defence missiles for winter.",
+    "verification": {
+      "body_sha256": "1bcb99a8bfe122ee92c536f955565c5d13a1854ff53c67a9f8eac16d9cf46cd6",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "181a27e2eafcf6240d316ee4926faadefe6bf6a32a69f5aaeaa4917598850255",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-12-04T06:27:38+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-d822333991d8a507",
+    "quote_text": "On Thursday, German Defence Minister Boris Pistorius said a drone had exploded \"in very close proximity\" to the embassy's grounds, adding \"it doesn't matter whether it was intentional or not\".\n\nThen he addressed Putin in Russian: \"Mr President, what happened in Kyiv is dangerous, it is provocative and it is completely unacceptable.\"",
+    "speaker": "Boris Pistorius",
+    "quote_kind": "direct_quote",
+    "topics": [
+      "escalation_risks"
+    ],
+    "materiality": 3,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+    "published_at": "2026-12-03T08:42:30+00:00",
+    "extracted_at": "2026-12-04T06:27:38+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "098362b0a01bfbf57032ebe74c3e75bcadc4d06571c0f0d6e3d544db78cadae3",
+    "locator": {
+      "end": "p13.s0",
+      "paragraphs": [
+        12,
+        13
+      ],
+      "start": "p12.s0"
+    },
+    "rationale": "Germany's sharp response to damage to its embassy signals diplomatic escalation risk.",
+    "verification": {
+      "body_sha256": "1bcb99a8bfe122ee92c536f955565c5d13a1854ff53c67a9f8eac16d9cf46cd6",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "181a27e2eafcf6240d316ee4926faadefe6bf6a32a69f5aaeaa4917598850255",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-12-04T06:27:38+00:00",
+      "verifier": "verify-v1"
+    }
+  },
+  {
+    "quote_id": "Q-f676368ab390242e",
+    "quote_text": "Wadephul said: \"Drone attacks like these on the densely populated centre of the Ukrainian capital have only one aim: to spread fear and terror.\n\n\"Russia must know that we will not be intimidated, not now and not in the future, not in Kyiv, and not if hybrid tactics elsewhere are meant to unsettle our societies.\"",
+    "speaker": "Johann Wadephul",
+    "quote_kind": "direct_quote",
+    "topics": [
+      "escalation_risks",
+      "international_support"
+    ],
+    "materiality": 3,
+    "source_id": "bbc",
+    "source_name": "BBC",
+    "publication_name": "BBC News",
+    "article_title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "article_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+    "published_at": "2026-12-03T08:42:30+00:00",
+    "extracted_at": "2026-12-04T06:27:38+00:00",
+    "extractor_model": "claude-sonnet-5-5",
+    "quote_sha256": "e340cd3b82b9b7f86240721f3b9ee7d452b1c516536613a0daeff8971f563f28",
+    "locator": {
+      "end": "p25.s0",
+      "paragraphs": [
+        24,
+        25
+      ],
+      "start": "p24.s0"
+    },
+    "rationale": "German foreign minister signals resolve and references Russian hybrid tactics against Europe.",
+    "verification": {
+      "body_sha256": "1bcb99a8bfe122ee92c536f955565c5d13a1854ff53c67a9f8eac16d9cf46cd6",
+      "length_ok": true,
+      "materiality_in_range": true,
+      "metadata_article_title": true,
+      "metadata_article_url": true,
+      "metadata_publication_name": true,
+      "metadata_published_at": true,
+      "metadata_source_name": true,
+      "model_copy_matches_source": true,
+      "no_contamination": true,
+      "no_headings_in_span": true,
+      "raw_sha256": "181a27e2eafcf6240d316ee4926faadefe6bf6a32a69f5aaeaa4917598850255",
+      "ruleset": "2026-11-17.1",
+      "span_ids_valid": true,
+      "span_ordered": true,
+      "span_size_ok": true,
+      "speaker_traceable": true,
+      "topics_valid": true,
+      "verbatim_in_article_body": true,
+      "verified_at": "2026-12-04T06:27:38+00:00",
+      "verifier": "verify-v1"
+    }
   }
 ]
