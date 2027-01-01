@@ -1,0 +1,17 @@
+{
+  "period": [
+    "2026-12-19",
+    "2027-01-01"
+  ],
+  "generated_at": "2027-01-01T14:01:01",
+  "llm": {},
+  "plan": {
+    "sections": [],
+    "obsolete": [],
+    "not_material": []
+  },
+  "validation_notes": [],
+  "render_verification_problems": [],
+  "quotes_in_window": 0,
+  "quote_hashes": {}
+}
